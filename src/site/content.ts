@@ -10,9 +10,9 @@ export const LAUNCH_TAG = `Launching ${LAUNCH_YEAR}`;
 export const PRIVACY_NOTE = "This site records visits, including IP address, for its own statistics.";
 
 export const SEO = {
-  title: "Jwt Smith Technologies | Sonance, Vyron & Verixa — Amol Yadav & Aarushi Bahir",
+  title: "Jwt Smith Technologies | Sonance, Vyron & Verixa",
   description:
-    "Jwt Smith Technologies is a cybersecurity-led product company founded by Amol Yadav (Jwt Smith) with co-founder Aarushi Bahir. Building Sonance, Vyron and Verixa — launching 2027.",
+    "Jwt Smith Technologies, founded by Amol Yadav with co-founder Aarushi Bahir, is building Sonance, Vyron and Verixa. Launching 2027.",
   keywords:
     "Jwt Smith Technologies, Jwt Smith, Amol Yadav, Aarushi Bahir, JwtAaru, Sonance, Vyron, Verixa, cybersecurity, AI security agent, music app, skill-learning platform",
 };
