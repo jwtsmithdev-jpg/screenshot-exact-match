@@ -45,7 +45,7 @@ export function buildJsonLd(siteUrl: string) {
         "@id": `${siteUrl}/#webpage`,
         url: `${siteUrl}/`,
         name: SEO.title,
-        description: SEO.description, sameAs: ["https://www.crunchbase.com/organization/jwt-smith-technologies"],
+        description: SEO.description,
         isPartOf: { "@id": siteId },
         about: { "@id": orgId },
       },
